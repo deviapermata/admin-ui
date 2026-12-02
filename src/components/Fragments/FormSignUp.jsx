@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router-dom";
 import LabeledInput from "../Elements/LabeledInput";
 import Button from "../Elements/Button";
 
@@ -112,9 +113,9 @@ function FormSignUp() {
       {/* link start */}
       <div className="flex justify-center mt-6 text-xs text-gray-03">
         Already have an account?{" "}
-        <a href="#signin" className="text-primary font-bold ml-1">
+        <Link to="/login" className="text-primary font-bold ml-1">
           Sign in here
-        </a>
+        </Link>
       </div>
       {/* link end */}
     </>
