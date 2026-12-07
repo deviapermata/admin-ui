@@ -1,12 +1,18 @@
 import React from "react";
 import Card from "../Elements/Card";
 
-function CardBalance() {
+function CardBalance(props) {
+  const { data } = props;
+
   return (
-    <Card
-      title="Total Balance"
-      desc="Lorem ipsum dolor sit amet consectetur adipisicing elit. Id deleniti excepturi accusamus eveniet, quasi, expedita aspernatur minima dolor placeat voluptas laborum quis quos. Illo, sausa sunt nobis voluptas sapiente!"
-    />
+    <>
+      <Card
+        title="Total Balance"
+        desc={data.map((item) => (
+          <div key={item.id}>{item.bankName}</div>
+        ))}
+      />
+    </>
   );
 }
 

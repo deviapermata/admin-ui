@@ -1,150 +1,5 @@
 import Icon from "./components/Elements/Icon";
 
-export const bills = [
-  {
-    id: 1,
-    name: "Figma - Yearly Plan",
-    description:
-      "For advanced security and more flexible controls, the Proffesional plans help you scale design process company-wide.",
-    icon: <Icon.Figma />,
-    date: "15",
-    month: "May",
-    lastCharge: "2022-05-14",
-    amount: 150,
-  },
-  {
-    id: 2,
-    name: "Adobe Inc - Yearly Plan",
-    description:
-      "For advanced security and more flexible controls, the Proffesional plans help you scale design process company-wide.",
-    icon: <Icon.Adobe />,
-    date: "16",
-    month: "June",
-    lastCharge: "2022-06-17",
-    amount: 559,
-  },
-];
-
-export const expensesBreakdowns = [
-  {
-    id: 1,
-    category: "Housing",
-    amount: 250,
-    percentage: 15,
-    icon: <Icon.House />,
-    arrow: (
-      <div className="text-special-red">
-        <Icon.ArrowUp size={16} />
-      </div>
-    ),
-  },
-  {
-    id: 2,
-    category: "Food",
-    amount: 350,
-    percentage: 8,
-    icon: <Icon.Food />,
-    arrow: (
-      <div className="text-special-green">
-        <Icon.ArrowDown size={16} />
-      </div>
-    ),
-  },
-  {
-    id: 3,
-    category: "Transportation",
-    amount: 50,
-    percentage: 12,
-    icon: <Icon.Transport />,
-    arrow: (
-      <div className="text-special-green">
-        <Icon.ArrowDown size={16} />
-      </div>
-    ),
-  },
-  {
-    id: 4,
-    category: "Entertainment",
-    amount: 80,
-    percentage: 15,
-    icon: <Icon.Gamepad />,
-    arrow: (
-      <div className="text-special-green">
-        <Icon.ArrowDown size={16} />
-      </div>
-    ),
-  },
-  {
-    id: 5,
-    category: "Shopping",
-    amount: 420,
-    percentage: 25,
-    icon: <Icon.Shopping />,
-    arrow: (
-      <div className="text-special-red">
-        <Icon.ArrowUp size={16} />
-      </div>
-    ),
-  },
-  {
-    id: 6,
-    category: "Others",
-    amount: 650,
-    percentage: 23,
-    icon: <Icon.Other />,
-    arrow: (
-      <div className="text-special-red">
-        <Icon.ArrowUp size={16} />
-      </div>
-    ),
-  },
-];
-
-export const expensesStatistics = [
-  {
-    id: 1,
-    date: "17 Sun",
-    amountThisWeek: 250000,
-    amountLastWeek: 50000,
-  },
-  {
-    id: 2,
-    date: "18 Mon",
-    amountThisWeek: 50000,
-    amountLastWeek: 10000,
-  },
-  {
-    id: 3,
-    date: "19 Tue",
-    amountThisWeek: 10000,
-    amountLastWeek: 50000,
-  },
-  {
-    id: 4,
-    date: "20 Wed",
-    amountThisWeek: 50000,
-    amountLastWeek: 50000,
-  },
-  {
-    id: 5,
-    date: "21 Thu",
-    amountThisWeek: 50000,
-    amountLastWeek: 10000,
-  },
-  {
-    id: 6,
-    date: "22 Fri",
-    amountThisWeek: 250000,
-    amountLastWeek: 10000,
-  },
-  {
-    id: 7,
-    date: "23 Sat",
-    amountThisWeek: 50000,
-    amountLastWeek: 10000,
-  },
-];
-
 export const transactions = [
   {
     id: 1,
@@ -236,6 +91,82 @@ export const transactions = [
   },
 ];
 
+export const bills = [
+  {
+    id: 1,
+    name: "Figma - Yearly Plan",
+    description:
+      "For advanced security and more flexible controls, the Pro plan helps you scale.",
+    logo: <Icon.Figma />,
+    date: "15",
+    month: "May",
+    lastCharge: "2022-05-14",
+    amount: 150,
+  },
+  {
+    id: 2,
+    name: "Adobe Inc - Yearly Plan",
+    description:
+      "For advanced security and more flexible controls, the Pro plan helps you scale.",
+    logo: <Icon.Adobe />,
+    date: "16",
+    month: "June",
+    lastCharge: "2022-06-17",
+    amount: 559,
+  },
+];
+
+export const expensesBreakdowns = [
+  {
+    id: 1,
+    category: "Housing",
+    amount: 250,
+    percentage: 15,
+    icon: <Icon.House />,
+    arrow: <Icon.ArrowUp color="#E73D1C" />,
+  },
+  {
+    id: 2,
+    category: "Food",
+    amount: 350,
+    percentage: 8,
+    icon: <Icon.Food />,
+    arrow: <Icon.ArrowDown color="#4DAF6E" />,
+  },
+  {
+    id: 3,
+    category: "Transportation",
+    amount: 50,
+    percentage: 12,
+    icon: <Icon.Transport />,
+    arrow: <Icon.ArrowDown color="#4DAF6E" />,
+  },
+  {
+    id: 4,
+    category: "Entertainment",
+    amount: 80,
+    percentage: 15,
+    icon: <Icon.Movie />,
+    arrow: <Icon.ArrowDown color="#4DAF6E" />,
+  },
+  {
+    id: 5,
+    category: "Shopping",
+    amount: 420,
+    percentage: 25,
+    icon: <Icon.Shopping />,
+    arrow: <Icon.ArrowUp color="#E73D1C" />,
+  },
+  {
+    id: 6,
+    category: "Others",
+    amount: 650,
+    percentage: 23,
+    icon: <Icon.Other />,
+    arrow: <Icon.ArrowUp color="#E73D1C" />,
+  },
+];
+
 export const balances = [
   {
     id: 1,
@@ -244,7 +175,7 @@ export const balances = [
     accountType: "Credit Card",
     accountNumber: "3388 4556 8860 80000",
     balance: 25000,
-    logo: <Icon.Mastercard />,
+    logo: <Icon.Mastercard width={40} />,
   },
   {
     id: 2,
@@ -253,12 +184,12 @@ export const balances = [
     accountType: "Checking",
     accountNumber: "693 456 69 90000",
     balance: 25000,
-    logo: <Icon.Visa />,
+    logo: <Icon.Visa width={40} />,
   },
   {
     id: 3,
     bankName: "Brac Bank Ltd",
-    branchName: "",
+    branchName: "Saving",
     accountType: "Saving",
     accountNumber: "133 456 886 80000",
     balance: 25000,
@@ -266,8 +197,8 @@ export const balances = [
   },
   {
     id: 4,
-    bankName: "AB Bank Ltd",
-    branchName: "",
+    bankName: "AB Bank Ltd.",
+    branchName: "Park Street Branch",
     accountType: "Investment",
     accountNumber: "698 456 866 20000",
     balance: 25000,
@@ -277,7 +208,7 @@ export const balances = [
     id: 5,
     bankName: "Loan",
     branchName: "",
-    accountType: "City Bank Ltd",
+    accountType: "City Bank Ltd.",
     accountNumber: "363 456 896 60000",
     balance: 25000,
     logo: "",
@@ -288,6 +219,58 @@ export const goals = {
   id: 1,
   targetAmount: 20000,
   presentAmount: 12500,
-  month: 5,
+  month: "May",
   year: 2023,
+};
+
+export const expensesStatistics = {
+  dataKey: "date",
+  series: [
+    { dataKey: "amountThisWeek", label: "This Week", color: "#E8E8E8" },
+    { dataKey: "amountLastWeek", label: "Last Week", color: "#299D91" },
+  ],
+  data: [
+    {
+      id: 1,
+      date: "17 Sun",
+      amountThisWeek: 25000,
+      amountLastWeek: 50000,
+    },
+    {
+      id: 2,
+      date: "18 Mon",
+      amountThisWeek: 50000,
+      amountLastWeek: 10000,
+    },
+    {
+      id: 3,
+      date: "19 Tue",
+      amountThisWeek: 10000,
+      amountLastWeek: 50000,
+    },
+    {
+      id: 4,
+      date: "20 Wed",
+      amountThisWeek: 50000,
+      amountLastWeek: 50000,
+    },
+    {
+      id: 5,
+      date: "21 Thu",
+      amountThisWeek: 50000,
+      amountLastWeek: 10000,
+    },
+    {
+      id: 6,
+      date: "22 Fri",
+      amountThisWeek: 25000,
+      amountLastWeek: 10000,
+    },
+    {
+      id: 7,
+      date: "23 Sat",
+      amountThisWeek: 50000,
+      amountLastWeek: 10000,
+    },
+  ],
 };

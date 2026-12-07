@@ -1,12 +1,24 @@
 import React from "react";
 import Card from "../Elements/Card";
+import BarsDataset from "../Elements/BarsDataset";
 
-function CardStatistic() {
+function CardStatistic(props) {
+  const { data } = props;
+
   return (
-    <Card
-      title="Statistics"
-      desc="Lorem ipsum dolor sit amet consectetur adipisicing elit. Id deleniti excepturi accusamus eveniet, quasi, expedita aspernatur minima dolor placeat voluptas laborum quis quos. Illo, sausa sunt nobis voluptas sapiente!"
-    />
+    <>
+      <Card
+        title="Statistics"
+        desc={
+          <>
+            <select className="font-bold text-2xl">
+              <option>Weekly Comparison</option>
+            </select>
+            <BarsDataset dataset={data} />
+          </>
+        }
+      />
+    </>
   );
 }
 
