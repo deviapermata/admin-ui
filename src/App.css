@@ -2,11 +2,15 @@
 
 @import "tailwindcss";
 
-@theme {
+:root {
+  --primary-color: #299d91;
+}
+
+@theme inline {
   --font-body: "Inter", sans-serif;
   --font-poppins: "Poppins", sans-serif;
 
-  --color-primary: #299D91;
+  --color-primary: var(--primary-color);
   --color-secondary: #525256;
   --color-defaultBlack: #191919;
 
@@ -29,21 +33,21 @@ html {
 }
 
 .theme-green {
-  --color-primary: #299d91;
+  --primary-color: #299d91;
 }
 
 .theme-blue {
-  --color-primary: #1e90ff;
+  --primary-color: #1e90ff;
 }
 
 .theme-purple {
-  --color-primary: #6a5acd;
+  --primary-color: #6a5acd;
 }
 
 .theme-pink {
-  --color-primary: #db7093;
+  --primary-color: #db7093;
 }
 
 .theme-brown {
-  --color-primary: #8b4513;
+  --primary-color: #8b4513;
 }

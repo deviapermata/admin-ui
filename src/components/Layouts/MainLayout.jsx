@@ -1,4 +1,4 @@
-import React, { useContext, useState } from "react";
+import React, { useContext } from "react";
 import Logo from "../Elements/Logo";
 import Input from "../Elements/Input";
 import NotificationsIcon from "@mui/icons-material/Notifications";
@@ -69,12 +69,14 @@ function MainLayout(props) {
             </div>
           </div>
           <div>
-            <div className="flex bg-special-bg3 text-white px-4 py-3 rounded-md">
-              <div className="mx-auto sm:mx-0 text-primary">
-                <Icon.Logout />
+            <NavLink to="/login">
+              <div className="flex bg-special-bg3 text-white px-4 py-3 rounded-md hover:scale-105">
+                <div className="mx-auto sm:mx-0 text-primary">
+                  <Icon.Logout />
+                </div>
+                <div className="ms-3 hidden sm:block">Logout</div>
               </div>
-              <div className="ms-3 hidden sm:block">Logout</div>
-            </div>
+            </NavLink>
             <div className="border my-10 border-b-special-bg"></div>
             <div className="flex justify-between items-center">
               <div>Avatar</div>

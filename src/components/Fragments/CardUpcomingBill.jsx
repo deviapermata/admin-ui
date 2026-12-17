@@ -19,7 +19,7 @@ function CardUpcomingBill(props) {
                     <span className="text-2xl font-bold">{item.date}</span>
                   </div>
                   <div className="ms-10">
-                    {item.icon}
+                    {item.logo}
                     <span className="font-bold">{item.name}</span>
                     <br />
                     <span className="text-xs">Last Charge - {item.lastCharge}</span>

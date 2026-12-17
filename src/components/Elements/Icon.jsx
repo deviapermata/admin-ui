@@ -32,6 +32,11 @@ const createIcon =
   ({ size = 24, color = "currentColor", ...props }) =>
     <SVG width={size} height={size} stroke={color} {...props} />;
 
+const createLogo =
+  (SVG) =>
+  ({ width = 64, height = 24, ...props }) =>
+    <SVG width={width} height={height} {...props} />;
+
 const Icon = {
   Overview: createIcon(OverviewSVG),
   Transaction: createIcon(TransactionSVG),
@@ -43,8 +48,8 @@ const Icon = {
   Detail: createIcon(DetailSVG),
   ChevronRight: createIcon(ChevronRightSVG),
   Logout: createIcon(LogoutSVG),
-  Adobe: createIcon(AdobeSVG),
-  Figma: createIcon(FigmaSVG),
+  Adobe: createLogo(AdobeSVG),
+  Figma: createLogo(FigmaSVG),
   Food: createIcon(FoodSVG),
   Gamepad: createIcon(GamepadSVG),
   House: createIcon(HouseSVG),
