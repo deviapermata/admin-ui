@@ -1,20 +1,13 @@
 import React from "react";
 
 function Button(props) {
-  const { children, type = "submit", variant = "primary" } = props;
-
-  const baseClasses = "h-12 rounded-md text-sm w-full";
-  const variantClasses = {
-    primary: "bg-primary text-white",
-    secondary: "bg-gray-05 text-gray-02",
-  };
-
-  const finalClasses = `${baseClasses} ${
-    variantClasses[variant] || variantClasses.primary
-  }`;
+  const { children, variant = "bg-primary w-full text-white", type = "submit" } = props;
 
   return (
-    <button className={finalClasses} type={type}>
+    <button
+      className={`h-12 rounded-md text-sm cursor-pointer hover:scale-105 transition-transform duration-200 ${variant}`}
+      type={type}
+    >
       {children}
     </button>
   );
